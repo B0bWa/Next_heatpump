@@ -1,3 +1,5 @@
+ADVIES: GEBRUIK DE NEXT_HEATPUMP_HOMEY VERSIE, DEZE WORDT NIET MEER VERDER ONTWIKKELD zie: https://github.com/B0bWa/next_heatpump_homey
+
 # Next_heatpump — Home Assistant-integratie
 
 
